@@ -1,0 +1,128 @@
+<style>
+  table.blog-plan {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: Arial, sans-serif;
+    margin-bottom: 1.5rem;
+  }
+
+  table.blog-plan th,
+  table.blog-plan td {
+    border: 1px solid #ddd;
+    padding: 0.75rem 1rem;
+    text-align: left;
+    vertical-align: top;
+  }
+
+  table.blog-plan thead th {
+    background-color: #4f46e5; /* Indigo-600 */
+    color: white;
+    font-weight: 600;
+  }
+
+  table.blog-plan tbody tr:nth-child(even) {
+    background-color: #f9fafb; /* gray-50 */
+  }
+
+  table.blog-plan tbody tr:hover {
+    background-color: #eef2ff; /* indigo-100 */
+  }
+
+  table.blog-plan td code {
+    background-color: #f3f4f6; /* gray-100 */
+    padding: 0.15rem 0.3rem;
+    border-radius: 0.25rem;
+    font-size: 0.9em;
+  }
+
+  @media (max-width: 768px) {
+    table.blog-plan th,
+    table.blog-plan td {
+      padding: 0.5rem;
+      font-size: 0.85rem;
+    }
+  }
+</style>
+
+<table class="blog-plan">
+  <thead>
+    <tr>
+      <th>Tuần</th>
+      <th>Ngày</th>
+      <th>Chủ đề học</th>
+      <th>Task học</th>
+      <th>Task thực hành Blog</th>
+      <th>Thời gian estimate</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Tuần 1</td>
+      <td>13-08 → 17-08</td>
+      <td>Ruby cơ bản</td>
+      <td>
+        - Biến, kiểu dữ liệu, cấu trúc điều khiển (if, case, loops)<br>
+        - Method, block, proc, lambda<br>
+        - Class, module, inheritance, mixin<br>
+        - Exception handling
+      </td>
+      <td>
+        - Tạo project Rails mới <code>blog_app</code><br>
+        - Tạo model <code>Post</code> với thuộc tính <code>title:string</code> và <code>content:text</code><br>
+        - Thêm vài record bằng Rails console
+      </td>
+      <td>~14h (7h học, 7h làm)</td>
+    </tr>
+    <tr>
+      <td>Tuần 2</td>
+      <td>18-08 → 24-08</td>
+      <td>Enumerable & ActiveRecord</td>
+      <td>
+        - Enumerable: map, select, reject, each_with_index…<br>
+        - ActiveRecord associations (belongs_to, has_many)<br>
+        - Validations và callbacks<br>
+        - Migration & schema management
+      </td>
+      <td>
+        - Tạo model <code>Comment</code> với relation <code>Post has_many :comments</code><br>
+        - Thêm validations (presence, length)<br>
+        - Thêm callbacks (ví dụ set default value)
+      </td>
+      <td>~14h (7h học, 7h làm)</td>
+    </tr>
+    <tr>
+      <td>Tuần 3</td>
+      <td>25-08 → 31-08</td>
+      <td>Rails MVC & Routes + Hotwire</td>
+      <td>
+        - Rails MVC, controller, views, routes, RESTful conventions<br>
+        - Forms & handling params<br>
+        - Hotwire & Stimulus setup, Turbo Frames
+      </td>
+      <td>
+        - Tạo <code>PostsController</code> với actions: index, show, new, create, edit, update, destroy<br>
+        - Tạo views: index, show, form partials<br>
+        - Thêm Turbo Frames để cập nhật danh sách post realtime<br>
+        - Thêm <code>CommentsController</code> CRUD actions, form trong show post
+      </td>
+      <td>~14h (7h học, 7h làm)</td>
+    </tr>
+    <tr>
+      <td>Tuần 4</td>
+      <td>01-09 → 07-09</td>
+      <td>Hoàn thiện Blog + Nâng cao</td>
+      <td>
+        - Stimulus: DOM manipulation, event handling<br>
+        - UI/UX nhỏ: button disable, form validation, flash messages
+      </td>
+      <td>
+        - Thêm tính năng search/filter post<br>
+        - Thêm pagination (5 post/trang)<br>
+        - Stimulus: live preview content khi viết post<br>
+        - Hoàn thiện CRUD Blog + Comments, deploy thử local
+      </td>
+      <td>~15h (7h học, 8h làm)</td>
+    </tr>
+  </tbody>
+</table>
+
